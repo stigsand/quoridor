@@ -1,0 +1,6 @@
+npm create vite@latest . -- \
+    --template react-ts \
+    --no-immediate \
+    --no-eslint \
+    --overwrite \
+    --no-interactive
